@@ -1,0 +1,16 @@
+# Third-party binaries: never commit them
+*.dll
+*.kpack
+*.dat
+*.co
+*.hsaco
+*.exe
+*.node
+*.tar.gz
+*.zip
+
+# Local data
+backups/
+therock*/
+logs/
+*.log

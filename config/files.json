@@ -1,0 +1,63 @@
+{
+  "target": "gfx1030",
+  "vendorPackage": "win-llama-rocm-vendor-v6",
+  "runtime": ["amdhip64_7.dll", "amd_comgr.dll", "rocm_kpack.dll"],
+  "versions": {
+    "10.1.0": {
+      "package": "therock-dist-windows-gfx103X-all-10.1.0.tar.gz",
+      "url": "https://stable.repo.amd.com/rocm/core/tarball/therock-dist-windows-gfx103X-all-10.1.0.tar.gz",
+      "vendorBin": [
+        { "source": "amdhip64_7.dll", "dest": "amdhip64_7.dll" },
+        { "source": "amd_comgr.dll", "dest": "amd_comgr.dll" },
+        { "source": "amd_comgr.dll", "dest": "amd_comgr_3.dll" },
+        { "source": "rocm_kpack.dll", "dest": "rocm_kpack.dll" },
+        { "source": "hipblas.dll", "dest": "libhipblas.dll" },
+        { "source": "libhipblaslt.dll", "dest": "libhipblaslt.dll" },
+        { "source": "rocblas.dll", "dest": "rocblas.dll" },
+        { "source": "rocsolver.dll", "dest": "rocsolver.dll" },
+        { "source": "origami.dll", "dest": "origami.dll" },
+        { "source": "hiprtc0716.dll", "dest": "hiprtc0716.dll" },
+        { "source": "hiprtc-builtins0716.dll", "dest": "hiprtc-builtins0716.dll" }
+      ],
+      "sha256": {
+        "amdhip64_7.dll": "b32262c752ae962a8f3dd2cd5462bb85526963821bb6b7a24754cb0398b68236",
+        "amd_comgr.dll": "a606921824b3b4bf061b0bfcd31a23b5027713ea4c2dbbb15015e36b45217725",
+        "rocm_kpack.dll": "34f8d771332e6aa505e85dd10c552bc3d8af59a46478354a8bf7268c916bde6e",
+        "hipblas.dll": "66454e2bc14bf3015cf4d8b3c2ce323e44ec3825eb7368440b6fcb33bc13c6f6",
+        "libhipblaslt.dll": "b496f6437e2bcb8fa3dd25147b4eac8195abef0a79931a9fa133319d46e049cd",
+        "rocblas.dll": "ca39f77521db8e6557939a6b893c1f2d4c9b05b4249cd4e4c6f82c7c28c7b560",
+        "rocsolver.dll": "f0ceaac4bc8c8680aefc87f2065e6d3ae5baecf6e365e09f4cd89cc6cf77a09d",
+        "origami.dll": "b7fdd6158b1fc17178c02603b0c4fa79f3f44e9b663fcc6d3644683c653d8830",
+        "hiprtc0716.dll": "412b699942f53ce5ecb564fc0bf66fc39982856cf145bc7bc0296ad82dba11f0",
+        "hiprtc-builtins0716.dll": "f125c009f036975c033d7af3f430c24f469399e704dc72ab39471251c1ea991f"
+      }
+    },
+    "7.14.0": {
+      "package": "therock-dist-windows-gfx103X-all-7.14.0.tar.gz",
+      "url": "https://repo.amd.com/rocm/tarball-multi-arch/therock-dist-windows-gfx103X-all-7.14.0.tar.gz",
+      "vendorBin": [
+        { "source": "amdhip64_7.dll", "dest": "amdhip64_7.dll" },
+        { "source": "amd_comgr.dll", "dest": "amd_comgr.dll" },
+        { "source": "amd_comgr.dll", "dest": "amd_comgr_3.dll" },
+        { "source": "rocm_kpack.dll", "dest": "rocm_kpack.dll" },
+        { "source": "hipblas.dll", "dest": "libhipblas.dll" },
+        { "source": "libhipblaslt.dll", "dest": "libhipblaslt.dll" },
+        { "source": "rocblas.dll", "dest": "rocblas.dll" },
+        { "source": "rocsolver.dll", "dest": "rocsolver.dll" },
+        { "source": "hiprtc0714.dll", "dest": "hiprtc0714.dll" },
+        { "source": "hiprtc-builtins0714.dll", "dest": "hiprtc-builtins0714.dll" }
+      ],
+      "sha256": {
+        "amdhip64_7.dll": "b2640438b6f78c2495dafd962eced84373431b8f26f1081120877b3c719aa57d",
+        "amd_comgr.dll": "476c0683c2c39d4ce05ac15d749207002d6486c85a96f76c96310d9baca45f4e",
+        "rocm_kpack.dll": "c3510bf30d5c8b0195c37d05e18044c1b3bc8fe2bc13e915f165cd10270f317d",
+        "hipblas.dll": "f6b9fe2ace53e9776d960b5bb18602c73815f976d29f1b6f04c2e3818816910a",
+        "libhipblaslt.dll": "a5d91885464936a063a8e88df557aba562f49b46db6b2ffd37699cd6292a18bb",
+        "rocblas.dll": "faa3658dcd9ad6dc123320e56f5d999f91a1120753bbfbc196fc30ff0c2b89b7",
+        "rocsolver.dll": "5cdb8c481758949bde3b76d17adb2df65011963a51d1a488364512ae5b30e73d",
+        "hiprtc0714.dll": "7aad8d0ba8d267fcf71bffd1899dd64efefc0281c06b491d3bdf3af6635c4e3a",
+        "hiprtc-builtins0714.dll": "f2a7ad1896bd8e552ad657169a352681a46565f5d587e729c5bb772cfdcd5c01"
+      }
+    }
+  }
+}
