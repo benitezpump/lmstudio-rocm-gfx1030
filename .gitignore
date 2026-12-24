@@ -14,3 +14,4 @@ backups/
 therock*/
 logs/
 *.log
+*.old.csv

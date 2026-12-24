@@ -1,0 +1,468 @@
+date,time,model,quantization,backend,runtime_version,gpus,context,test,variant,tokens_per_second,ttft_seconds
+2026-12-07,01:48,qwen3.8-35b-a3b-distill,IQ4_XS,Vulkan,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,base,107.5,0.07
+2026-12-07,01:48,qwen3.8-35b-a3b-distill,IQ4_XS,Vulkan,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,sin_mtp,90.6,0.07
+2026-12-07,01:48,qwen3.8-35b-a3b-distill,IQ4_XS,Vulkan,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,ts_3-2,104.9,0.07
+2026-12-07,01:54,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,Vulkan,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,base,104.8,0.07
+2026-12-07,01:54,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,Vulkan,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,sin_mtp,83.2,0.07
+2026-12-07,01:54,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,Vulkan,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,ts_3-2,104.8,0.07
+2026-12-07,02:00,gemma-4-26b-a4b-qat,QAT Q4_0,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,83.5,0.05
+2026-12-07,02:00,gemma-4-26b-a4b-qat,QAT Q4_0,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,ts_3-2,84.4,0.04
+2026-12-07,02:09,inkling-2-mini,Q4_K_M,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,4.9,0.29
+2026-12-07,02:09,inkling-2-mini,Q4_K_M,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,ts_3-2,6.5,0.23
+2026-12-07,02:23,qwen3.8-27b-gsq-mtp,GSQ-RCO IQ3_S (MTP),Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,30.1,0.18
+2026-12-07,02:23,qwen3.8-27b-gsq-mtp,GSQ-RCO IQ3_S (MTP),Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,sin_mtp,28.6,0.17
+2026-12-07,02:23,qwen3.8-27b-gsq-mtp,GSQ-RCO IQ3_S (MTP),Vulkan,2.86.1,RX 6800 XT,64k,short prompt,solo_xt,34.4,0.15
+2026-12-07,02:29,qwen3.8-27b-gsq,GSQ-RCO IQ3_S,Vulkan,2.86.1,RX 6800 XT,64k,short prompt,base,30.1,0.15
+2026-12-07,02:31,gpt-oss-20b,MXFP4,Vulkan,2.86.1,RX 6800 XT,64k,short prompt,base,118.7,0.03
+2026-12-07,02:33,bonsai-2.5-27b-mtp,Q2_0 (MTP),Vulkan,2.86.1,RX 6800 XT,64k,short prompt,base,68.4,0.11
+2026-12-07,02:34,qwen4-35b-a3b,Q4_K_M,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,72.6,0.07
+2026-12-07,02:34,qwen4-35b-a3b,Q4_K_M,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,sin_mtp,76.6,0.07
+2026-12-07,02:34,qwen4-35b-a3b,Q4_K_M,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,ts_3-2,68.5,0.07
+2026-12-07,02:40,qwen4-35b-a3b-ud,UD-Q4_K_XL,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,73.3,0.07
+2026-12-07,02:40,qwen4-35b-a3b-ud,UD-Q4_K_XL,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,sin_mtp,67.5,0.07
+2026-12-07,02:45,gemma-4-31b-qat,QAT Q4_0,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,21.3,0.13
+2026-12-07,02:45,gemma-4-31b-qat,QAT Q4_0,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,ts_3-2,21.5,0.13
+2026-12-07,02:55,qwen3.8-27b,Q6_K,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,30.6,0.17
+2026-12-07,02:55,qwen3.8-27b,Q6_K,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,sin_mtp,19.5,0.17
+2026-12-07,02:55,qwen3.8-27b,Q6_K,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,ts_3-2,31.0,0.18
+2026-12-07,03:09,devstral-small-2-24b,UD-Q4_K_XL,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,28.7,0.04
+2026-12-07,03:09,devstral-small-2-24b,UD-Q4_K_XL,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,ts_3-2,28.5,0.04
+2026-12-07,03:19,inkling-2-mini,Q4_K_M,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,5.6,0.27
+2026-12-07,03:19,inkling-2-mini,Q4_K_M,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,ts_2-3,5.7,0.26
+2026-12-07,03:19,inkling-2-mini,Q4_K_M,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,ts_1-2,6.5,0.19
+2026-12-07,03:19,inkling-2-mini,Q4_K_M,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,moe10,6.9,0.21
+2026-12-07,03:42,gemma-4-31b-qat,QAT Q4_0,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,21.4,0.13
+2026-12-07,03:42,gemma-4-31b-qat,QAT Q4_0,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,sin_vision_gpu,21.4,0.14
+2026-12-07,03:52,qwen3.8-27b,Q6_K,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,30.5,0.18
+2026-12-07,03:52,qwen3.8-27b,Q6_K,Vulkan,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,sin_vision_gpu,30.1,0.18
+2026-12-07,04:54,qwen3.8-35b-a3b-distill,IQ4_XS,ROCm,2.22.0,RX 6800 XT + RX 6800,128k,short prompt,rocm,102.1,0.04
+2026-12-07,04:56,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.22.0,RX 6800 XT + RX 6800,128k,short prompt,rocm,101.8,0.04
+2026-12-07,04:59,gemma-4-26b-a4b-qat,QAT Q4_0,ROCm,2.22.0,RX 6800 XT + RX 6800,64k,short prompt,rocm,88.6,0.06
+2026-12-07,05:00,gpt-oss-20b,MXFP4,ROCm,2.22.0,RX 6800 XT,64k,short prompt,rocm,118.0,0.06
+2026-12-07,05:02,qwen3.8-27b-gsq,GSQ-RCO IQ3_S,ROCm,2.22.0,RX 6800 XT,64k,short prompt,rocm,26.2,0.25
+2026-12-07,05:05,qwen3.8-27b-gsq-mtp,GSQ-RCO IQ3_S (MTP),ROCm,2.22.0,RX 6800 XT,64k,short prompt,rocm,24.2,0.37
+2026-12-07,05:08,qwen3.8-27b,Q6_K,ROCm,2.22.0,RX 6800 XT + RX 6800,64k,short prompt,rocm,32.2,0.22
+2026-12-07,05:10,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.22.0,RX 6800 XT + RX 6800,64k,short prompt,rocm,25.8,0.04
+2026-12-07,05:13,gemma-4-31b-qat,QAT Q4_0,ROCm,2.22.0,RX 6800 XT + RX 6800,64k,short prompt,rocm,22.1,0.16
+2026-12-07,06:30,qwen4-35b-a3b-ud,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,rocm,78.3,0.09
+2026-12-07,06:33,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,rocm,34.1,0.11
+2026-12-07,06:35,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,rocm,66.8,0.08
+2026-12-07,06:37,gemma-4-31b-qat,QAT Q4_0,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,rocm,22.2,0.17
+2026-12-07,06:42,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,rocm,29.2,0.04
+2026-12-07,06:45,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,rocm,29.0,0.04
+2026-12-07,06:47,qwen3.8-27b-gsq-mtp,GSQ-RCO IQ3_S (MTP),ROCm,2.86.1,RX 6800 XT,64k,short prompt,rocm,47.9,0.14
+2026-12-07,06:49,qwen3.8-27b-gsq,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT,64k,short prompt,rocm,31.3,0.14
+2026-12-07,06:52,bonsai-2.5-27b-mtp,Q2_0 (MTP),ROCm,2.86.1,RX 6800 XT,64k,short prompt,rocm,64.8,0.13
+2026-12-07,06:53,gpt-oss-20b,MXFP4,ROCm,2.86.1,RX 6800 XT,64k,short prompt,rocm,120.0,0.03
+2026-12-07,06:55,gemma-4-26b-a4b-qat,QAT Q4_0,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,rocm,92.3,0.05
+2026-12-07,06:56,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,rocm,128.0,0.08
+2026-12-07,06:59,qwen3.8-35b-a3b-distill,IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,rocm,127.5,0.08
+2026-12-07,07:39,qwen3.8-35b-a3b-distill,IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,base,135.2,0.08
+2026-12-07,07:39,qwen3.8-35b-a3b-distill,IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,ctx256k,133.2,0.08
+2026-12-07,07:41,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,base,130.0,0.08
+2026-12-07,07:41,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,ctx256k,131.3,0.08
+2026-12-07,07:45,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,75.7,0.07
+2026-12-07,07:45,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,ctx128k,73.4,0.07
+2026-12-07,07:45,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,ctx256k,73.3,0.07
+2026-12-07,07:51,gemma-4-26b-a4b-qat,QAT Q4_0,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,93.5,0.05
+2026-12-07,07:51,gemma-4-26b-a4b-qat,QAT Q4_0,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,ctx128k,93.9,0.05
+2026-12-07,07:51,gemma-4-26b-a4b-qat,QAT Q4_0,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,ctx256k,93.6,0.05
+2026-12-07,07:55,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,base,33.3,0.11
+2026-12-07,07:55,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,128k,short prompt,ctx128k,29.3,0.11
+2026-12-07,07:55,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,128k,short prompt,ctx128k_moe35,26.4,0.12
+2026-12-07,08:02,bonsai-2.5-27b-mtp,Q2_0 (MTP),ROCm,2.86.1,RX 6800 XT,64k,short prompt,base,62.5,0.17
+2026-12-07,08:02,bonsai-2.5-27b-mtp,Q2_0 (MTP),ROCm,2.86.1,RX 6800 XT,128k,short prompt,ctx128k,63.6,0.19
+2026-12-07,08:04,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,29.2,0.04
+2026-12-07,08:04,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,ctx96k,29.1,0.04
+2026-12-07,08:04,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,ctx128k,29.0,0.04
+2026-12-08,03:43,qwen4-35b-a3b-ud5,UD-Q5_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,81.9,0.09
+2026-12-08,03:43,qwen4-35b-a3b-ud5,UD-Q5_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,sin_vision_gpu,86.7,0.07
+2026-12-08,03:43,qwen4-35b-a3b-ud5,UD-Q5_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,sin_mtp,58.3,0.07
+2026-12-08,03:43,qwen4-35b-a3b-ud5,UD-Q5_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,ctx128k_sin_vision,87.4,0.08
+2026-12-08,08:51,qwen3.8-27b-gsq,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT,64k,short prompt,base,33.0,0.11
+2026-12-08,08:51,qwen3.8-27b-gsq,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,ambas_128k,31.8,0.13
+2026-12-08,08:54,qwen3.8-27b-gsq-mtp,GSQ-RCO IQ3_S (MTP),ROCm,2.86.1,RX 6800 XT,64k,short prompt,base,48.9,0.13
+2026-12-08,08:54,qwen3.8-27b-gsq-mtp,GSQ-RCO IQ3_S (MTP),ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,ambas_128k,44.7,0.15
+2026-12-08,08:57,gpt-oss-20b,MXFP4,ROCm,2.86.1,RX 6800 XT,64k,short prompt,base,119.9,0.03
+2026-12-08,08:57,gpt-oss-20b,MXFP4,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,ambas_64k,104.4,0.04
+2026-12-08,08:57,gpt-oss-20b,MXFP4,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,ambas_128k,103.4,0.03
+2026-12-08,09:08,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,base,31.2,0.11
+2026-12-08,09:08,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,expertos_rx_8,20.6,0.09
+2026-12-08,09:08,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,expertos_rx_10,15.5,0.10
+2026-12-08,09:08,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,expertos_rx_12,12.5,0.12
+2026-12-08,09:21,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,base,31.7,0.10
+2026-12-08,09:21,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,moe25,41.6,0.08
+2026-12-08,09:21,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,moe20,41.8,0.07
+2026-12-08,09:21,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,moe15,44.2,0.07
+2026-12-08,09:21,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,32k,short prompt,moe20_ctx32k,46.3,0.07
+2026-12-08,11:20,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,base,44.0,0.08
+2026-12-08,11:20,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,moe10,38.0,0.07
+2026-12-08,11:20,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,moe05,23.8,0.09
+2026-12-08,11:42,gemma-4-31b-qat,QAT Q4_0,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,base,21.8,0.15
+2026-12-08,11:42,gemma-4-31b-qat,QAT Q4_0,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,kv_q8,22.5,0.14
+2026-12-08,11:42,gemma-4-31b-qat,QAT Q4_0,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,kv_q8_128k,20.2,0.14
+2026-12-08,12:00,gemma-4-31b-qat,QAT Q4_0,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,kv_q8,22.5,0.14
+2026-12-08,12:00,gemma-4-31b-qat,QAT Q4_0,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,kv_q8_drafter,39.4,0.14
+2026-12-08,12:00,gemma-4-31b-qat,QAT Q4_0,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,kv_q8_drafter_B,38.4,0.14
+2026-12-08,12:11,muse-glimmer-30b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,base,26.0,0.12
+2026-12-08,12:11,muse-glimmer-30b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,sin_vision_gpu,26.0,0.11
+2026-12-08,12:11,muse-glimmer-30b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,ctx64k,26.0,0.11
+2026-12-10,00:33,muse-glimmer-30b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,kv_q8,25.5,0.12
+2026-12-10,00:33,muse-glimmer-30b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,kv_q8_dflash,35.0,0.13
+2026-12-10,00:33,muse-glimmer-30b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,kv_q8_dflash_B,36.6,0.13
+2026-12-10,00:57,qwen3.8-27b,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,actual,35.1,0.19
+2026-12-10,01:13,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,actual,28.2,0.04
+2026-12-10,01:21,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,actual,72.5,0.07
+2026-12-10,01:29,qwen3.8-27b-gsq,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,actual,31.5,0.15
+2026-12-10,01:29,qwen3.8-27b-gsq-mtp,GSQ-RCO IQ3_S (MTP),ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,actual,43.5,0.18
+2026-12-10,01:42,qwen3.8-27b,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,actual,37.4,0.19
+2026-12-10,01:42,qwen3.8-27b,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,sube_96k,35.7,0.19
+2026-12-10,01:42,qwen3.8-27b,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,sube_128k,37.0,0.19
+2026-12-10,01:42,qwen3.8-27b,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,sube_128k_sinvis,31.3,0.19
+2026-12-10,01:49,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,actual,28.1,0.04
+2026-12-10,01:49,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,112k,short prompt,sube_112k,28.5,0.04
+2026-12-10,01:49,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,sube_128k,28.4,0.04
+2026-12-10,01:49,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,sube_128k_sinvis,28.2,0.04
+2026-12-10,01:57,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,actual,74.4,0.07
+2026-12-10,01:57,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,192k,short prompt,sube_192k,75.0,0.07
+2026-12-10,01:57,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,sube_256k,67.8,0.07
+2026-12-10,01:57,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,sube_256k_sinvis,69.9,0.07
+2026-12-10,02:07,qwen3.8-27b-gsq,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,actual,31.9,0.15
+2026-12-10,02:07,qwen3.8-27b-gsq,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT + RX 6800,192k,short prompt,sube_192k,32.0,0.14
+2026-12-10,02:07,qwen3.8-27b-gsq,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,sube_256k,32.0,0.14
+2026-12-10,02:07,qwen3.8-27b-gsq-mtp,GSQ-RCO IQ3_S (MTP),ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,actual,43.4,0.18
+2026-12-10,02:07,qwen3.8-27b-gsq-mtp,GSQ-RCO IQ3_S (MTP),ROCm,2.86.1,RX 6800 XT + RX 6800,192k,short prompt,sube_192k,44.6,0.17
+2026-12-10,02:07,qwen3.8-27b-gsq-mtp,GSQ-RCO IQ3_S (MTP),ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,sube_256k,46.5,0.17
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_actual,71.3,0.07
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_actual,68.5,4.50
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_actual,73.7,
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ub1024,71.7,0.07
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ub1024,59.4,4.20
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ub1024,73.6,
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ub2048,69.5,0.07
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ub2048,64.9,17.10
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ub2048,70.4,
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ngram_mod,63.7,0.07
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ngram_mod,64.9,4.50
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ngram_mod,85.3,
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ngram_simple,70.2,0.07
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ngram_simple,65.6,4.50
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ngram_simple,80.8,
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_cache_reuse,66.4,0.07
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_cache_reuse,67.4,4.50
+2026-12-10,11:36,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_cache_reuse,71.8,
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_actual,32.6,0.11
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_actual,29.1,75.90
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_actual,30.4,
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_tb12,31.7,0.65
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_tb12,29.4,76.80
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_tb12,30.0,
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_t5_tb12,31.6,0.82
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_t5_tb12,29.1,78.60
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_t5_tb12,29.9,
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_prio,30.8,0.38
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_prio,28.4,77.80
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_prio,29.9,
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_ub2048,30.7,0.11
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_ub2048,27.8,68.20
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_ub2048,28.4,
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_cache_reuse,28.5,0.14
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_cache_reuse,29.3,76.30
+2026-12-10,11:52,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_cache_reuse,29.4,
+2026-12-10,20:57,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_actual,77.1,0.07
+2026-12-10,20:57,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_actual,72.8,4.30
+2026-12-10,20:57,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_actual,78.4,
+2026-12-10,20:57,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_mtp_integrado,76.6,0.08
+2026-12-10,20:57,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_mtp_integrado,79.9,7.90
+2026-12-10,20:57,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_mtp_integrado,109.1,
+2026-12-10,21:12,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,32k,short prompt,t_ctx32k,21.0,0.05
+2026-12-10,21:12,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,32k,long prompt,t_ctx32k,17.9,34.30
+2026-12-10,21:12,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,32k,text copy,t_ctx32k,20.2,
+2026-12-10,21:12,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,short prompt,t_ctx48k,21.0,0.05
+2026-12-10,21:12,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,long prompt,t_ctx48k,18.0,34.30
+2026-12-10,21:12,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,text copy,t_ctx48k,20.5,
+2026-12-10,21:12,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_ctx64k,21.0,0.05
+2026-12-10,21:12,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_ctx64k,17.9,34.30
+2026-12-10,21:12,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_ctx64k,20.4,
+2026-12-10,23:22,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_actual,80.1,0.09
+2026-12-10,23:22,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_actual,72.6,7.90
+2026-12-10,23:22,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_actual,109.6,
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_actual,21.0,0.05
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_actual,17.7,34.30
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_actual,20.1,
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_ngram_simple,20.7,0.05
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_ngram_simple,17.6,34.30
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_ngram_simple,20.1,
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_ngram_mod,20.8,0.05
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_ngram_mod,17.6,34.30
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_ngram_mod,20.1,
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,short prompt,t_ub1024_48k,20.5,0.05
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,long prompt,t_ub1024_48k,17.6,34.30
+2026-12-10,23:42,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,text copy,t_ub1024_48k,19.9,
+2026-12-11,00:07,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_actual,29.6,0.12
+2026-12-11,00:07,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_actual,33.6,14.70
+2026-12-11,00:07,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_actual,33.7,
+2026-12-11,00:07,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_ngram_simple,36.0,0.10
+2026-12-11,00:07,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_ngram_simple,31.4,14.90
+2026-12-11,00:07,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_ngram_simple,33.1,
+2026-12-11,00:07,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_ngram_mod,34.1,0.10
+2026-12-11,00:07,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_ngram_mod,32.5,15.10
+2026-12-11,00:07,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_ngram_mod,33.8,
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_actual,29.3,0.04
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_actual,26.7,16.50
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_actual,28.6,
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_ub1024,29.3,0.04
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_ub1024,26.8,16.50
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_ub1024,28.6,
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_ub2048,29.3,0.04
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_ub2048,26.7,16.50
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_ub2048,28.6,
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_ngram_simple,29.3,0.04
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_ngram_simple,26.7,16.50
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_ngram_simple,28.6,
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_ngram_mod,29.3,0.04
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_ngram_mod,26.8,16.50
+2026-12-11,00:18,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_ngram_mod,28.6,
+2026-12-11,05:22,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_actual,29.2,0.04
+2026-12-11,05:22,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_actual,26.5,16.50
+2026-12-11,05:22,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_actual,28.5,
+2026-12-11,05:22,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_ub2048,29.1,0.04
+2026-12-11,05:22,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_ub2048,26.6,17.60
+2026-12-11,05:22,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_ub2048,28.4,
+2026-12-11,05:22,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_ngram_mod,29.6,0.04
+2026-12-11,05:22,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_ngram_mod,26.7,16.50
+2026-12-11,05:22,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_ngram_mod,41.1,
+2026-12-12,16:12,qwen3.8-27b,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_ctx64k,36.1,0.18
+2026-12-12,16:12,qwen3.8-27b,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_ctx64k,33.7,33.60
+2026-12-12,16:12,qwen3.8-27b,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_ctx64k,43.7,
+2026-12-12,16:12,qwen3.8-27b-ud6,UD-Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_ctx64k,35.7,0.18
+2026-12-12,16:12,qwen3.8-27b-ud6,UD-Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_ctx64k,36.1,31.60
+2026-12-12,16:12,qwen3.8-27b-ud6,UD-Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_ctx64k,46.2,
+2026-12-12,16:18,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_ctx64k,43.7,0.17
+2026-12-12,16:18,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_ctx64k,38.8,29.60
+2026-12-12,16:18,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_ctx64k,52.9,
+2026-12-12,16:18,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_ctx96k,40.1,0.18
+2026-12-12,16:18,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_ctx96k,35.5,29.60
+2026-12-12,16:18,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_ctx96k,49.3,
+2026-12-12,16:18,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ctx128k,43.2,0.17
+2026-12-12,16:18,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ctx128k,40.2,29.50
+2026-12-12,16:18,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ctx128k,52.0,
+2026-12-12,18:59,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_actual,80.5,0.09
+2026-12-12,18:59,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_actual,70.7,7.90
+2026-12-12,18:59,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_actual,110.3,
+2026-12-12,18:59,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_dflash,85.9,0.10
+2026-12-12,18:59,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_dflash,73.3,7.20
+2026-12-12,18:59,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_dflash,109.0,
+2026-12-12,18:59,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_dflash_B,85.0,0.10
+2026-12-12,18:59,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_dflash_B,74.8,7.20
+2026-12-12,18:59,qwen4-35b-a3b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_dflash_B,108.4,
+2026-12-12,22:47,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_actual,41.2,0.18
+2026-12-12,22:47,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_actual,37.9,30.10
+2026-12-12,22:47,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_actual,51.8,
+2026-12-12,22:47,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_dflash,42.0,0.21
+2026-12-12,22:47,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_dflash,38.8,29.40
+2026-12-12,22:47,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_dflash,54.2,
+2026-12-12,22:47,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_dflash_lc,42.4,0.20
+2026-12-12,22:47,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_dflash_lc,40.6,29.50
+2026-12-12,22:47,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_dflash_lc,49.7,
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_actual,41.6,0.18
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_actual,40.3,30.20
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_actual,56.0,
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_dflash_d5,37.1,0.21
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_dflash_d5,33.6,29.40
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_dflash_d5,48.7,
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_dflash_d7,29.5,0.21
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_dflash_d7,35.8,29.60
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_dflash_d7,41.4,
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_dflash_d10,28.4,0.23
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_dflash_d10,28.3,30.20
+2026-12-12,22:58,qwen3.8-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_dflash_d10,44.3,
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_ctx64k,75.5,0.07
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_ctx64k,63.0,4.60
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_ctx64k,71.9,
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_ctx96k,76.0,0.07
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_ctx96k,71.7,9.10
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_ctx96k,76.0,
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ctx128k,74.4,0.07
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ctx128k,71.7,9.10
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ctx128k,69.5,
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_ctx64k_dflash,74.4,0.11
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_ctx64k_dflash,59.8,11.80
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_ctx64k_dflash,86.9,
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ctx128k_dflash,87.3,0.11
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ctx128k_dflash,82.1,11.60
+2026-12-13,00:44,qwen3.6-35b-q6k,Q6_K,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ctx128k_dflash,115.4,
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_ctx64k,24.9,0.14
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_ctx64k,24.3,17.60
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_ctx64k,25.0,
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ctx128k,24.8,0.16
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ctx128k,24.4,17.70
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ctx128k,24.8,
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ctx128k_dflash,39.6,0.19
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ctx128k_dflash,45.0,29.20
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ctx128k_dflash,49.3,
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ctx128k_dflash_d5,32.1,0.21
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ctx128k_dflash_d5,34.5,29.30
+2026-12-13,01:51,qwen3.6-27b-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ctx128k_dflash_d5,42.9,
+2026-12-13,10:27,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_actual,31.1,0.11
+2026-12-13,10:27,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_actual,28.7,78.20
+2026-12-13,10:27,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_actual,29.9,
+2026-12-13,10:27,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_dspark,23.2,0.11
+2026-12-13,10:27,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_dspark,15.9,76.70
+2026-12-13,10:27,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_dspark,35.0,
+2026-12-13,10:27,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,short prompt,t_dspark_lc,22.9,0.11
+2026-12-13,10:27,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,long prompt,t_dspark_lc,16.4,76.00
+2026-12-13,10:27,inkling-2-mini,Q4_K_M,ROCm,2.86.1,RX 6800 XT,64k,text copy,t_dspark_lc,35.5,
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_actual,20.6,0.05
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_actual,17.6,56.20
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_actual,19.8,
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,short prompt,t_draft3b_48k,21.1,0.05
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,long prompt,t_draft3b_48k,18.0,34.70
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,text copy,t_draft3b_48k,20.2,
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,short prompt,t_draft3b_simple_48k,20.9,0.05
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,long prompt,t_draft3b_simple_48k,17.8,34.80
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,text copy,t_draft3b_simple_48k,20.2,
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_ngram_simple,20.6,0.05
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_ngram_simple,13.2,60.10
+2026-12-13,10:58,nanbeige4.3-33b,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_ngram_simple,22.6,
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_actual,29.3,0.04
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_actual,26.8,16.80
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_actual,28.7,
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_draft_ministral,29.3,0.04
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_draft_ministral,26.8,16.80
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_draft_ministral,28.7,
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_draft_ministral_simple,33.1,0.04
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_draft_ministral_simple,9.8,51.90
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_draft_ministral_simple,30.2,
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_ngram_simple,29.3,0.04
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_ngram_simple,26.8,16.80
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_ngram_simple,50.3,
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_ngram_mod,29.5,0.04
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_ngram_mod,26.8,16.80
+2026-12-13,11:24,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_ngram_mod,41.5,
+2026-12-13,11:45,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_draft_ministral_64k,38.4,0.05
+2026-12-13,11:45,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_draft_ministral_64k,18.8,21.20
+2026-12-13,11:45,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_draft_ministral_64k,41.3,
+2026-12-13,11:45,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,short prompt,t_draft_ministral_48k,34.1,0.05
+2026-12-13,11:45,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,long prompt,t_draft_ministral_48k,12.8,21.20
+2026-12-13,11:45,devstral-small-2-24b,UD-Q4_K_XL,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,text copy,t_draft_ministral_48k,33.3,
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_actual,29.5,0.04
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_actual,27.0,16.80
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_actual,28.7,
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,short prompt,t_ngram_simple,29.6,0.04
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,long prompt,t_ngram_simple,26.9,16.80
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,96k,text copy,t_ngram_simple,50.4,
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_draft_ministral_64k,37.2,0.04
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_draft_ministral_64k,17.6,22.90
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_draft_ministral_64k,40.8,
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,short prompt,t_draft_ministral_48k,33.8,0.05
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,long prompt,t_draft_ministral_48k,13.0,22.50
+2026-12-13,11:52,devstral-lms-q4km,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,48k,text copy,t_draft_ministral_48k,32.7,
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,short prompt,t_ctx64k,98.5,0.05
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,long prompt,t_ctx64k,90.6,5.10
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,64k,text copy,t_ctx64k,97.7,
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ctx128k,94.7,0.05
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ctx128k,90.4,5.10
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ctx128k,97.7,
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,t_ctx256k,98.2,0.05
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,long prompt,t_ctx256k,90.0,5.10
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,text copy,t_ctx256k,97.5,
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_ctx128k_ngram,97.6,0.05
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_ctx128k_ngram,95.3,5.10
+2026-12-13,12:52,flint-v1.1,Q4_K_M,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_ctx128k_ngram,101.2,
+2026-12-14,00:51,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,t_dmax2,131.3,0.06
+2026-12-14,00:51,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,long prompt,t_dmax2,133.5,5.10
+2026-12-14,00:51,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,text copy,t_dmax2,138.9,
+2026-12-14,00:51,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,t_actual,130.8,0.08
+2026-12-14,00:51,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,long prompt,t_actual,142.7,5.10
+2026-12-14,00:51,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,text copy,t_actual,148.0,
+2026-12-14,00:51,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,t_dflash,111.2,0.10
+2026-12-14,00:51,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,long prompt,t_dflash,92.8,9.90
+2026-12-14,00:51,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,text copy,t_dflash,138.9,
+2026-12-14,03:05,qwen3.8-35b-a3b-distill,IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,t_actual,143.6,0.08
+2026-12-14,03:05,qwen3.8-35b-a3b-distill,IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,long prompt,t_actual,147.1,5.20
+2026-12-14,03:05,qwen3.8-35b-a3b-distill,IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,text copy,t_actual,186.8,
+2026-12-14,03:05,qwen3.8-35b-a3b-distill,IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,short prompt,t_dflash,130.3,0.09
+2026-12-14,03:05,qwen3.8-35b-a3b-distill,IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,long prompt,t_dflash,118.1,5.10
+2026-12-14,03:05,qwen3.8-35b-a3b-distill,IQ4_XS,ROCm,2.86.1,RX 6800 XT + RX 6800,256k,text copy,t_dflash,181.3,
+2026-12-17,12:56,swift-qwen4-iq3s,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_actual,66.4,0.07
+2026-12-17,12:56,swift-qwen4-iq3s,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_actual,65.6,4.10
+2026-12-17,12:56,swift-qwen4-iq3s,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_actual,70.4,
+2026-12-17,12:56,swift-qwen4-iq3s,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,short prompt,t_dflash,77.9,0.10
+2026-12-17,12:56,swift-qwen4-iq3s,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,long prompt,t_dflash,64.6,6.80
+2026-12-17,12:56,swift-qwen4-iq3s,GSQ-RCO IQ3_S,ROCm,2.86.1,RX 6800 XT + RX 6800,128k,text copy,t_dflash,96.6,
+2026-12-17,15:03,qwen4-35b-a3b,Q4_K_M,ROCm,2.87.0,RX 6800 XT + RX 6800,128k,short prompt,t_actual,88.8,0.10
+2026-12-17,15:03,qwen4-35b-a3b,Q4_K_M,ROCm,2.87.0,RX 6800 XT + RX 6800,128k,long prompt,t_actual,67.3,7.00
+2026-12-17,15:03,qwen4-35b-a3b,Q4_K_M,ROCm,2.87.0,RX 6800 XT + RX 6800,128k,text copy,t_actual,106.6,
+2026-12-17,15:06,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.87.0,RX 6800 XT + RX 6800,256k,short prompt,t_actual,134.9,0.08
+2026-12-17,15:06,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.87.0,RX 6800 XT + RX 6800,256k,long prompt,t_actual,132.8,5.10
+2026-12-17,15:06,qwen3.6-35b-a3b-mtp,UD-IQ4_XS,ROCm,2.87.0,RX 6800 XT + RX 6800,256k,text copy,t_actual,156.0,
+2026-12-17,15:09,qwen4-35b-a3b,Q4_K_M,ROCm,2.87.0,RX 6800 XT + RX 6800,128k,short prompt,t_actual,87.5,0.10
+2026-12-17,15:09,qwen4-35b-a3b,Q4_K_M,ROCm,2.87.0,RX 6800 XT + RX 6800,128k,long prompt,t_actual,81.0,7.00
+2026-12-17,15:09,qwen4-35b-a3b,Q4_K_M,ROCm,2.87.0,RX 6800 XT + RX 6800,128k,text copy,t_actual,110.4,
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,short prompt,t_actual,25.3,0.13
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,long prompt,t_actual,41.7,28.20
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,text copy,t_actual,69.4,
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,short prompt,t_d3,13.6,0.17
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,long prompt,t_d3,16.7,60.80
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,text copy,t_d3,21.4,
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,short prompt,t_d7,30.7,0.12
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,long prompt,t_d7,36.7,28.00
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,text copy,t_d7,59.9,
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,short prompt,t_sindflash,27.6,0.11
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,long prompt,t_sindflash,26.7,16.90
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,1024k,text copy,t_sindflash,27.2,
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,512k,short prompt,t_ctx512k,27.9,0.12
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,512k,long prompt,t_ctx512k,34.9,28.00
+2026-12-20,01:06,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,512k,text copy,t_ctx512k,116.4,
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,256k,short prompt,t_256k_d7,32.2,0.13
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,256k,long prompt,t_256k_d7,38.0,28.10
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,256k,text copy,t_256k_d7,69.8,
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,128k,short prompt,t_128k_d7,31.4,0.12
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,128k,long prompt,t_128k_d7,41.1,28.10
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,128k,text copy,t_128k_d7,65.6,
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,256k,short prompt,t_256k_d7_strict,31.1,0.13
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,256k,long prompt,t_256k_d7_strict,40.5,28.10
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,256k,text copy,t_256k_d7_strict,62.6,
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,128k,short prompt,t_128k_d15,27.2,0.12
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,128k,long prompt,t_128k_d15,41.0,28.00
+2026-12-20,01:48,muse-glimmer-1.5,INT4 Q4_K,ROCm,2.89.0,RX 6800 XT + RX 6800,128k,text copy,t_128k_d15,134.7,
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,short prompt,t_actual,34.1,0.11
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,long prompt,t_actual,32.0,14.00
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,text copy,t_actual,32.2,
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,short prompt,t_ds2_d7,12.9,0.11
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,long prompt,t_ds2_d7,18.2,14.00
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,text copy,t_ds2_d7,30.4,
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,short prompt,t_ds2_d3,19.4,0.11
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,long prompt,t_ds2_d3,20.1,14.10
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,text copy,t_ds2_d3,37.3,
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,short prompt,t_ds2_dflash,12.5,0.10
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,long prompt,t_ds2_dflash,17.2,14.10
+2026-12-20,14:36,inkling-2-mini,Q4_K_M,ROCm,2.89.0,RX 6800 XT,64k,text copy,t_ds2_dflash,35.3,
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,short prompt,t_actual,68.5,0.06
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,long prompt,t_actual,60.7,9.90
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,text copy,t_actual,64.1,
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,128k,short prompt,t_128k,62.4,0.06
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,128k,long prompt,t_128k,42.3,10.80
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,128k,text copy,t_128k,55.0,
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,short prompt,t_cpu10,56.5,0.08
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,long prompt,t_cpu10,51.1,10.30
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,text copy,t_cpu10,53.2,
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,256k,short prompt,t_256k,56.2,0.07
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,256k,long prompt,t_256k,39.9,43.20
+2026-12-22,12:56,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,256k,text copy,t_256k,44.4,
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,short prompt,t_actual,68.4,0.06
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,long prompt,t_actual,60.4,9.90
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,text copy,t_actual,64.0,
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,short prompt,t_ds_d3,52.5,0.07
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,long prompt,t_ds_d3,60.1,40.70
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,text copy,t_ds_d3,95.1,
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,short prompt,t_ds_d7,36.5,0.07
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,long prompt,t_ds_d7,36.4,40.70
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,text copy,t_ds_d7,87.0,
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,short prompt,t_dsista_d3,52.6,0.07
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,long prompt,t_dsista_d3,60.6,40.50
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,text copy,t_dsista_d3,98.3,
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,short prompt,t_dsista_d7,35.5,0.07
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,long prompt,t_dsista_d7,41.2,40.70
+2026-12-22,13:08,inkling-ista-iq3s,GSQ-RCO IQ3_S,ROCm,2.89.0,RX 6800 XT,64k,text copy,t_dsista_d7,88.9,
