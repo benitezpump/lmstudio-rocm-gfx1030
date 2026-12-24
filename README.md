@@ -40,7 +40,7 @@ The RX 6900 XT and 6950 XT are also gfx1030 but have not been tested. **RX 6700,
 
 ### ROCm or Vulkan?
 
-Both engines come with LM Studio. These tables compare them on the same PC, with the same models and the same text (runtime 2.90.0, and TheRock 10.1.0 on ROCm).
+Both engines come with LM Studio. These tables compare them on the same PC, with the same models and the same text (runtime 2.90.0, and TheRock 10.1.0 on ROCm). The vision module of the models was not loaded: LM Studio does load it, and it takes up to 1.7 GB of VRAM.
 
 **How to read the tables**
 

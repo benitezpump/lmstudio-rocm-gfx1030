@@ -420,7 +420,7 @@ function Write-Table {
         '- **Columns**: the card that ran the model. *A + B* means it was split between two cards. *+ CPU* means it did not fit in VRAM, at least with one engine, and part of it ran on the processor, which is slower.',
         '- **Bold**: the best engine of each runtime version. Differences below 5 % can be normal variation.',
         '- **VRAM**: the memory of each card in use during the test, in the same order as the cards. If the shared memory is above 1 GB, the model overflowed to the RAM and that result is slower than it could be.', '',
-        'Every value is the median of 3 runs, or a single run in the slowest tests. The answer always has a fixed length: 400 tokens, or 128 in the slowest tests.') { $md.Add($l) }
+        'Every value is the median of 3 runs, or a single run in the slowest tests. The answer always has a fixed length: 400 tokens, or 128 in the slowest tests. The vision module of the models was not loaded.') { $md.Add($l) }
     $pages = [IO.Path]::ChangeExtension($Output, $null).TrimEnd('.')
     $null = New-Item -ItemType Directory -Path $pages -Force
     $folder = Split-Path $pages -Leaf

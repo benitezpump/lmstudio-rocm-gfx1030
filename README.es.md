@@ -40,7 +40,7 @@ Las RX 6900 XT y 6950 XT también son gfx1030, pero no se han probado. **Las RX 
 
 ### ¿ROCm o Vulkan?
 
-Los dos motores vienen con LM Studio. Estas tablas los comparan en el mismo PC, con los mismos modelos y el mismo texto (runtime 2.90.0, y TheRock 10.1.0 en ROCm).
+Los dos motores vienen con LM Studio. Estas tablas los comparan en el mismo PC, con los mismos modelos y el mismo texto (runtime 2.90.0, y TheRock 10.1.0 en ROCm). No se cargó el módulo de visión de los modelos: LM Studio sí lo carga, y ocupa hasta 1.7 GB de VRAM.
 
 **Cómo leer las tablas**
 
