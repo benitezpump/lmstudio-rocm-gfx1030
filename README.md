@@ -44,7 +44,7 @@ Both engines come with LM Studio. These tables compare them on the same PC, with
 
 **How to read the tables**
 
-- **Prefill** is how fast the model reads your message before it answers, in tokens per second. A token is about three quarters of a word. **Higher is better.**
+- **Prefill** is how fast the model reads your message before it answers, in tokens per second (t/s). A token is about three quarters of a word. **Higher is better.**
 - **Decode** is how fast it writes the answer, in tokens per second. **Higher is better.**
 - **TTFT** (time to first token) is how long you wait from sending the message until the answer starts. Almost all of it is prefill. **Lower is better.**
 - **GPU** says which card ran the model. *Both* means it was split between the two, and *+ CPU* that it did not fit in the cards and part of it ran on the processor, which is slower.
@@ -52,7 +52,7 @@ Both engines come with LM Studio. These tables compare them on the same PC, with
 
 **Short message** (1,700 tokens, about two pages). This is like asking a question in a new chat:
 
-| Model | GPU | Prefill, ROCm | Prefill, Vulkan | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
+| Model | GPU | Prefill ROCm (t/s) | Prefill Vulkan (t/s) | Decode ROCm (t/s) | Decode Vulkan (t/s) | TTFT ROCm | TTFT Vulkan |
 |---|---|---:|---:|---:|---:|---:|---:|
 | gpt-oss-20b | RX 6800 XT | **2,677** | 1,397 | **132** | 114 | **0.6 s** | 1.2 s |
 | gpt-oss-20b | RX 6800 | **2,192** | 1,129 | **121** | 106 | **0.8 s** | 1.5 s |
@@ -63,7 +63,7 @@ Both engines come with LM Studio. These tables compare them on the same PC, with
 
 **Long message** (48,000 tokens, about the length of a short novel). This is like attaching a big document or continuing a very long chat:
 
-| Model | GPU | Prefill, ROCm | Prefill, Vulkan | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
+| Model | GPU | Prefill ROCm (t/s) | Prefill Vulkan (t/s) | Decode ROCm (t/s) | Decode Vulkan (t/s) | TTFT ROCm | TTFT Vulkan |
 |---|---|---:|---:|---:|---:|---:|---:|
 | gpt-oss-20b | RX 6800 XT | **1,313** | 140 | **98.2** | 77.6 | **36.6 s** | 343 s |
 | gpt-oss-20b | RX 6800 | **1,053** | 81.5 | **91.7** | 68.1 | **45.6 s** | 589 s |
@@ -88,7 +88,7 @@ They are two ways to write faster. A small, quick helper guesses several tokens 
 
 Each cell shows the decode speed without it → with it, and the change. Higher is better. Short message, on both cards:
 
-| Model | Type | ROCm | Vulkan |
+| Model | Type | ROCm (t/s) | Vulkan (t/s) |
 |---|---|---|---|
 | Muse-Glimmer-1.5-30B | DFlash | 27.9 → 51.9 (+86 %) | 27.8 → 46.1 (+66 %) |
 | Qwen3.6-35B-A3B | MTP | 98.3 → 137.9 (+40 %) | 89.9 → 113.5 (+26 %) |
