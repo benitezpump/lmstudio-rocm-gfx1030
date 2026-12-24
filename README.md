@@ -44,34 +44,35 @@ Both engines come with LM Studio. These tables compare them on the same PC, with
 
 **How to read the tables**
 
-- **Decode** is how fast the model writes, in tokens per second. A token is about three quarters of a word. **Higher is better.**
-- **TTFT** (time to first token) is how long you wait from sending the message until the answer starts. **Lower is better.**
+- **Prefill** is how fast the model reads your message before it answers, in tokens per second. A token is about three quarters of a word. **Higher is better.**
+- **Decode** is how fast it writes the answer, in tokens per second. **Higher is better.**
+- **TTFT** (time to first token) is how long you wait from sending the message until the answer starts. Almost all of it is prefill. **Lower is better.**
 - **GPU** says which card ran the model. *Both* means it was split between the two, and *+ CPU* that it did not fit in the cards and part of it ran on the processor, which is slower.
 - **Bold** marks the faster engine. There is no bold when the difference is below 5 %, because it can change from one run to another.
 
 **Short message** (1,700 tokens, about two pages). This is like asking a question in a new chat:
 
-| Model | GPU | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
-|---|---|---:|---:|---:|---:|
-| gpt-oss-20b | RX 6800 XT | **132** | 114 | **0.6 s** | 1.2 s |
-| gpt-oss-20b | RX 6800 | **121** | 106 | **0.8 s** | 1.5 s |
-| Muse-Glimmer-1.5-30B | Both | 27.9 | 27.8 | **2.7 s** | 5.8 s |
-| Qwen3.6-35B-A3B | Both | **98.3** | 89.9 | **0.7 s** | 1.2 s |
-| Qwen4-35B-A3B | Both + CPU | **86.0** | 80.3 | **0.8 s** | 1.1 s |
-| Inkling-2-Mini | RX 6800 XT + CPU | **50.6** | 45.8 | 7.0 s | **4.6 s** |
+| Model | GPU | Prefill, ROCm | Prefill, Vulkan | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
+|---|---|---:|---:|---:|---:|---:|---:|
+| gpt-oss-20b | RX 6800 XT | **2,677** | 1,397 | **132** | 114 | **0.6 s** | 1.2 s |
+| gpt-oss-20b | RX 6800 | **2,192** | 1,129 | **121** | 106 | **0.8 s** | 1.5 s |
+| Muse-Glimmer-1.5-30B | Both | **625** | 295 | 27.9 | 27.8 | **2.7 s** | 5.8 s |
+| Qwen3.6-35B-A3B | Both | **2,617** | 1,469 | **98.3** | 89.9 | **0.7 s** | 1.2 s |
+| Qwen4-35B-A3B | Both + CPU | **2,097** | 1,542 | **86.0** | 80.3 | **0.8 s** | 1.1 s |
+| Inkling-2-Mini | RX 6800 XT + CPU | 270 | **405** | **50.6** | 45.8 | 7.0 s | **4.6 s** |
 
 **Long message** (48,000 tokens, about the length of a short novel). This is like attaching a big document or continuing a very long chat:
 
-| Model | GPU | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
-|---|---|---:|---:|---:|---:|
-| gpt-oss-20b | RX 6800 XT | **98.2** | 77.6 | **36.6 s** | 343 s |
-| gpt-oss-20b | RX 6800 | **91.7** | 68.1 | **45.6 s** | 589 s |
-| Muse-Glimmer-1.5-30B | Both | 26.4 | 25.5 | **66.1 s** | 519 s |
-| Qwen3.6-35B-A3B | Both | **82.7** | 69.2 | **18.9 s** | 254 s |
-| Qwen4-35B-A3B | Both + CPU | **78.6** | 74.3 | **14.8 s** | 29.2 s |
-| Inkling-2-Mini | RX 6800 XT + CPU | **35.4** | 15.6 | **121 s** | 397 s |
+| Model | GPU | Prefill, ROCm | Prefill, Vulkan | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
+|---|---|---:|---:|---:|---:|---:|---:|
+| gpt-oss-20b | RX 6800 XT | **1,313** | 140 | **98.2** | 77.6 | **36.6 s** | 343 s |
+| gpt-oss-20b | RX 6800 | **1,053** | 81.5 | **91.7** | 68.1 | **45.6 s** | 589 s |
+| Muse-Glimmer-1.5-30B | Both | **727** | 92.5 | 26.4 | 25.5 | **66.1 s** | 519 s |
+| Qwen3.6-35B-A3B | Both | **2,551** | 189 | **82.7** | 69.2 | **18.9 s** | 254 s |
+| Qwen4-35B-A3B | Both + CPU | **3,252** | 1,647 | **78.6** | 74.3 | **14.8 s** | 29.2 s |
+| Inkling-2-Mini | RX 6800 XT + CPU | **438** | 134 | **35.4** | 15.6 | **121 s** | 397 s |
 
-For example, in the first row of the second table, gpt-oss-20b starts to answer after 37 seconds on ROCm and after almost 6 minutes on Vulkan. Then it writes 98 tokens per second on ROCm and 78 on Vulkan.
+For example, in the first row of the second table, gpt-oss-20b reads 1,313 tokens per second on ROCm and 140 on Vulkan. That is why it starts to answer after 37 seconds on ROCm and after almost 6 minutes on Vulkan. Then it writes 98 tokens per second on ROCm and 78 on Vulkan.
 
 **What they show**
 

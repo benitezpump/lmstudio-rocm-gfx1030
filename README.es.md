@@ -44,34 +44,35 @@ Los dos motores vienen con LM Studio. Estas tablas los comparan en el mismo PC, 
 
 **Cómo leer las tablas**
 
-- **Decode** es lo rápido que escribe el modelo, en tokens por segundo. Un token equivale más o menos a tres cuartos de palabra. **Cuanto más alto, mejor.**
-- **TTFT** (*time to first token*) es lo que esperas desde que envías el mensaje hasta que empieza la respuesta. **Cuanto más bajo, mejor.**
+- **Prefill** es lo rápido que el modelo lee tu mensaje antes de responder, en tokens por segundo. Un token equivale más o menos a tres cuartos de palabra. **Cuanto más alto, mejor.**
+- **Decode** es lo rápido que escribe la respuesta, en tokens por segundo. **Cuanto más alto, mejor.**
+- **TTFT** (*time to first token*) es lo que esperas desde que envías el mensaje hasta que empieza la respuesta. Casi todo es prefill. **Cuanto más bajo, mejor.**
 - **GPU** indica qué tarjeta ejecutó el modelo. *Las dos* significa que se repartió entre ambas, y *+ CPU*, que no cabía en las tarjetas y una parte la ejecutó el procesador, que es más lento.
 - **En negritas**, el motor más rápido. Si la diferencia es menor al 5 % no hay negritas, porque puede cambiar de una ejecución a otra.
 
 **Mensaje corto** (1,700 tokens, unas dos páginas). Es como hacer una pregunta en un chat nuevo:
 
-| Modelo | GPU | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
-|---|---|---:|---:|---:|---:|
-| gpt-oss-20b | RX 6800 XT | **132** | 114 | **0.6 s** | 1.2 s |
-| gpt-oss-20b | RX 6800 | **121** | 106 | **0.8 s** | 1.5 s |
-| Muse-Glimmer-1.5-30B | Las dos | 27.9 | 27.8 | **2.7 s** | 5.8 s |
-| Qwen3.6-35B-A3B | Las dos | **98.3** | 89.9 | **0.7 s** | 1.2 s |
-| Qwen4-35B-A3B | Las dos + CPU | **86.0** | 80.3 | **0.8 s** | 1.1 s |
-| Inkling-2-Mini | RX 6800 XT + CPU | **50.6** | 45.8 | 7.0 s | **4.6 s** |
+| Modelo | GPU | Prefill, ROCm | Prefill, Vulkan | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
+|---|---|---:|---:|---:|---:|---:|---:|
+| gpt-oss-20b | RX 6800 XT | **2,677** | 1,397 | **132** | 114 | **0.6 s** | 1.2 s |
+| gpt-oss-20b | RX 6800 | **2,192** | 1,129 | **121** | 106 | **0.8 s** | 1.5 s |
+| Muse-Glimmer-1.5-30B | Las dos | **625** | 295 | 27.9 | 27.8 | **2.7 s** | 5.8 s |
+| Qwen3.6-35B-A3B | Las dos | **2,617** | 1,469 | **98.3** | 89.9 | **0.7 s** | 1.2 s |
+| Qwen4-35B-A3B | Las dos + CPU | **2,097** | 1,542 | **86.0** | 80.3 | **0.8 s** | 1.1 s |
+| Inkling-2-Mini | RX 6800 XT + CPU | 270 | **405** | **50.6** | 45.8 | 7.0 s | **4.6 s** |
 
 **Mensaje largo** (48,000 tokens, lo que ocupa una novela corta). Es como adjuntar un documento grande o seguir un chat muy largo:
 
-| Modelo | GPU | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
-|---|---|---:|---:|---:|---:|
-| gpt-oss-20b | RX 6800 XT | **98.2** | 77.6 | **36.6 s** | 343 s |
-| gpt-oss-20b | RX 6800 | **91.7** | 68.1 | **45.6 s** | 589 s |
-| Muse-Glimmer-1.5-30B | Las dos | 26.4 | 25.5 | **66.1 s** | 519 s |
-| Qwen3.6-35B-A3B | Las dos | **82.7** | 69.2 | **18.9 s** | 254 s |
-| Qwen4-35B-A3B | Las dos + CPU | **78.6** | 74.3 | **14.8 s** | 29.2 s |
-| Inkling-2-Mini | RX 6800 XT + CPU | **35.4** | 15.6 | **121 s** | 397 s |
+| Modelo | GPU | Prefill, ROCm | Prefill, Vulkan | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
+|---|---|---:|---:|---:|---:|---:|---:|
+| gpt-oss-20b | RX 6800 XT | **1,313** | 140 | **98.2** | 77.6 | **36.6 s** | 343 s |
+| gpt-oss-20b | RX 6800 | **1,053** | 81.5 | **91.7** | 68.1 | **45.6 s** | 589 s |
+| Muse-Glimmer-1.5-30B | Las dos | **727** | 92.5 | 26.4 | 25.5 | **66.1 s** | 519 s |
+| Qwen3.6-35B-A3B | Las dos | **2,551** | 189 | **82.7** | 69.2 | **18.9 s** | 254 s |
+| Qwen4-35B-A3B | Las dos + CPU | **3,252** | 1,647 | **78.6** | 74.3 | **14.8 s** | 29.2 s |
+| Inkling-2-Mini | RX 6800 XT + CPU | **438** | 134 | **35.4** | 15.6 | **121 s** | 397 s |
 
-Por ejemplo, en la primera fila de la segunda tabla, gpt-oss-20b empieza a responder a los 37 segundos con ROCm y a los casi 6 minutos con Vulkan. Después escribe 98 tokens por segundo con ROCm y 78 con Vulkan.
+Por ejemplo, en la primera fila de la segunda tabla, gpt-oss-20b lee 1,313 tokens por segundo con ROCm y 140 con Vulkan. Por eso empieza a responder a los 37 segundos con ROCm y a los casi 6 minutos con Vulkan. Después escribe 98 tokens por segundo con ROCm y 78 con Vulkan.
 
 **Qué muestran**
 
