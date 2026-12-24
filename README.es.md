@@ -23,6 +23,8 @@ Un solo PC:
 | Drivers de pantalla | 32.0.21045.16010 (AMD Software 26.10.1), 32.0.21045.29003 y 32.0.21045.35002 |
 | LM Studio | 0.4.30, 0.4.31, 0.4.32 |
 
+Esta tabla muestra qué runtimes funcionan con cada versión de las librerías TheRock que instala este parche:
+
 | Runtime ROCm | TheRock 10.1.0 | TheRock 7.14.0 |
 |---|---|---|
 | 2.90.0 | ✅ Funciona | ✅ Funciona |
@@ -38,18 +40,42 @@ Las RX 6900 XT y 6950 XT también son gfx1030, pero no se han probado. **Las RX 
 
 ### ¿ROCm o Vulkan?
 
-Runtime 2.90.0, con TheRock 10.1.0 en ROCm. **Decode** es la velocidad al escribir, en tokens/s. **TTFT** es lo que esperas hasta el primer token.
+Los dos motores vienen con LM Studio. Estas tablas los comparan en el mismo PC, con los mismos modelos y el mismo texto (runtime 2.90.0, y TheRock 10.1.0 en ROCm).
 
-| Modelo | GPU | Decode, mensaje corto: ROCm | Vulkan | Decode, mensaje de 48k: ROCm | Vulkan | TTFT, mensaje de 48k: ROCm | Vulkan |
-|---|---|---:|---:|---:|---:|---:|---:|
-| gpt-oss-20b | RX 6800 XT | **132** | 114 | **98.2** | 77.6 | **36.6** s | 343 s |
-| gpt-oss-20b | RX 6800 | **121** | 106 | **91.7** | 68.1 | **45.6** s | 589 s |
-| Muse-Glimmer-1.5-30B | Las dos | 27.9 | 27.8 | 26.4 | 25.5 | **66.1** s | 519 s |
-| Qwen3.6-35B-A3B | Las dos | **98.3** | 89.9 | **82.7** | 69.2 | **18.9** s | 254 s |
-| Qwen4-35B-A3B | Las dos + CPU | **86.0** | 80.3 | **78.6** | 74.3 | **14.8** s | 29.2 s |
-| Inkling-2-Mini | RX 6800 XT + CPU | **50.6** | 45.8 | **35.4** | 15.6 | **121** s | 397 s |
+**Cómo leer las tablas**
 
-- **ROCm lee los mensajes largos mucho más rápido.** Con 48,000 tokens, gpt-oss-20b empieza a responder en 37 segundos con ROCm y en casi 6 minutos con Vulkan.
+- **Decode** es lo rápido que escribe el modelo, en tokens por segundo. Un token equivale más o menos a tres cuartos de palabra. **Cuanto más alto, mejor.**
+- **TTFT** (*time to first token*) es lo que esperas desde que envías el mensaje hasta que empieza la respuesta. **Cuanto más bajo, mejor.**
+- **GPU** indica qué tarjeta ejecutó el modelo. *Las dos* significa que se repartió entre ambas, y *+ CPU*, que no cabía en las tarjetas y una parte la ejecutó el procesador, que es más lento.
+- **En negritas**, el motor más rápido. Si la diferencia es menor al 5 % no hay negritas, porque puede cambiar de una ejecución a otra.
+
+**Mensaje corto** (1,700 tokens, unas dos páginas). Es como hacer una pregunta en un chat nuevo:
+
+| Modelo | GPU | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
+|---|---|---:|---:|---:|---:|
+| gpt-oss-20b | RX 6800 XT | **132** | 114 | **0.6 s** | 1.2 s |
+| gpt-oss-20b | RX 6800 | **121** | 106 | **0.8 s** | 1.5 s |
+| Muse-Glimmer-1.5-30B | Las dos | 27.9 | 27.8 | **2.7 s** | 5.8 s |
+| Qwen3.6-35B-A3B | Las dos | **98.3** | 89.9 | **0.7 s** | 1.2 s |
+| Qwen4-35B-A3B | Las dos + CPU | **86.0** | 80.3 | **0.8 s** | 1.1 s |
+| Inkling-2-Mini | RX 6800 XT + CPU | **50.6** | 45.8 | 7.0 s | **4.6 s** |
+
+**Mensaje largo** (48,000 tokens, lo que ocupa una novela corta). Es como adjuntar un documento grande o seguir un chat muy largo:
+
+| Modelo | GPU | Decode, ROCm | Decode, Vulkan | TTFT, ROCm | TTFT, Vulkan |
+|---|---|---:|---:|---:|---:|
+| gpt-oss-20b | RX 6800 XT | **98.2** | 77.6 | **36.6 s** | 343 s |
+| gpt-oss-20b | RX 6800 | **91.7** | 68.1 | **45.6 s** | 589 s |
+| Muse-Glimmer-1.5-30B | Las dos | 26.4 | 25.5 | **66.1 s** | 519 s |
+| Qwen3.6-35B-A3B | Las dos | **82.7** | 69.2 | **18.9 s** | 254 s |
+| Qwen4-35B-A3B | Las dos + CPU | **78.6** | 74.3 | **14.8 s** | 29.2 s |
+| Inkling-2-Mini | RX 6800 XT + CPU | **35.4** | 15.6 | **121 s** | 397 s |
+
+Por ejemplo, en la primera fila de la segunda tabla, gpt-oss-20b empieza a responder a los 37 segundos con ROCm y a los casi 6 minutos con Vulkan. Después escribe 98 tokens por segundo con ROCm y 78 con Vulkan.
+
+**Qué muestran**
+
+- **ROCm lee los mensajes largos mucho más rápido.** Con el mensaje largo, la espera es entre 2 y 13 veces menor que con Vulkan. Con el corto también es menor, salvo en Inkling 2 Mini.
 - **También escribe algo más rápido** en la mayoría de los modelos: hasta un 16 % con un mensaje corto. En Muse Glimmer empatan.
 - **TheRock 10.1.0 y 7.14.0 rinden igual** cuando el modelo cabe en la VRAM.
 - **El runtime 2.90.0 lee más rápido que el 2.89.0 en ROCm**: un 33 % más con Muse Glimmer. En Vulkan se volvió más lento con gpt-oss-20b, así que otras versiones de Vulkan pueden ir mejor con mensajes largos de lo que muestra esta tabla.
@@ -57,7 +83,9 @@ Runtime 2.90.0, con TheRock 10.1.0 en ROCm. **Decode** es la velocidad al escrib
 
 ### MTP y DFlash
 
-Decode sin y con decodificación especulativa, en las dos tarjetas:
+Son dos formas de escribir más rápido. Un ayudante pequeño y veloz adivina varios tokens seguidos y el modelo los revisa de golpe: si acierta, se ahorra tiempo. En **MTP** el ayudante va dentro del modelo; en **DFlash** es un archivo aparte.
+
+Cada celda muestra la velocidad de decode sin él → con él, y el cambio. Cuanto más alto, mejor. Mensaje corto, en las dos tarjetas:
 
 | Modelo | Tipo | ROCm | Vulkan |
 |---|---|---|---|
@@ -68,45 +96,9 @@ Decode sin y con decodificación especulativa, en las dos tarjetas:
 
 Necesitan VRAM libre. En una sola tarjeta, donde estos modelos no caben con los datos extra, la mayoría de las combinaciones fueron más lentas.
 
-Las 264 pruebas, con 4 runtimes de ROCm y 4 de Vulkan, las dos versiones de TheRock y cada tarjeta por separado, están en [docs/measurements.md](docs/measurements.md).
+Las 264 pruebas, con 4 runtimes de ROCm y 4 de Vulkan, las dos versiones de TheRock y cada tarjeta por separado, están en [docs/measurements.md](docs/measurements.md), con una página por modelo (en inglés).
 
-### Pruebas anteriores en la aplicación LM Studio
-
-Tokens/s al generar, medidos en LM Studio el 7 de diciembre de 2026 con un prompt corto (mediana de 3 ejecuciones; si se repitió, la última medición del día).
-
-| Modelo | GPU | Vulkan 2.86.1 | ROCm 2.22.0, sin parche | ROCm 2.86.1, con parche |
-|---|---|---|---|---|
-| Qwen3.8-35B-A3B Distill (IQ4_XS) | Las dos | 107.5 | 102.1 | **135.2** |
-| Qwen3.6-35B-A3B MTP (IQ4_XS) | Las dos | 104.8 | 101.8 | **130.0** |
-| gpt-oss-20b | RX 6800 XT | 118.7 | 118.0 | **120.0** |
-| Gemma 4 26B A4B QAT | Las dos | 83.5 | 88.6 | **93.5** |
-| Qwen4-35B-A3B MTP (UD-Q4_K_XL) | Las dos | 73.3 | no carga | **78.3** |
-| Qwen4-35B-A3B (Q4_K_M) | Las dos | **76.5** | no carga | 75.7 |
-| Ternary Bonsai 2.5 27B MTP (Q2_0) | RX 6800 XT | **68.4** | no carga | 62.5 |
-| Qwen3.8-27B GSQ-RCO MTP (IQ3_S) | RX 6800 XT | 34.4 | 24.2 | **47.9** |
-| Qwen3.8-27B GSQ-RCO (IQ3_S) | RX 6800 XT | 30.1 | 26.2 | **31.2** |
-| Devstral Small 2 24B (UD-Q4_K_XL) | Las dos | 28.6 | 25.8 | **29.2** |
-| Gemma 4 31B QAT | Las dos | 21.4 | 22.1 | **22.2** |
-
-- El runtime con parche usa TheRock 7.14.0. El ROCm 2.22.0 usa el paquete vendor anterior (v5), que detecta estas GPUs sin parche.
-- ROCm no siempre es más rápido: Vulkan ganó con Bonsai y empató con Qwen4 sin MTP. Los resultados también varían entre sesiones: Qwen4 sin MTP dio 66.8 y 75.7 tokens/s con ROCm 2.86.1 el mismo día.
-- Si un modelo cabe en una tarjeta, usar las dos puede ser más lento: gpt-oss-20b bajó de 120 a 104 tokens/s.
-
-### Runtimes ROCm más nuevos
-
-La misma prueba, todos con el parche de TheRock 7.14.0 (última medición con cada runtime):
-
-| Modelo | GPU | Contexto | 2.86.1 | 2.87.0 | 2.89.0 |
-|---|---|---|---|---|---|
-| Qwen3.6-35B-A3B MTP (IQ4_XS) | Las dos | 256k | 130.8 | 134.9 | – |
-| Qwen4-35B-A3B + DFlash (Q4_K_M) | Las dos | 128k | 85.9 | 87.5 | – |
-| Inkling 2 Mini (Q4_K_M), 30 % de expertos en CPU | RX 6800 XT | 64k | 31.1 | – | 34.1 |
-| Inkling 2 Mini GSQ-RCO (IQ3_S) | RX 6800 XT | 64k | – | – | 68.4 |
-| Muse Glimmer 1.5 30B + DFlash (INT4 Q4_K) | Las dos | 256k | – | – | 32.2 |
-
-Cuando el mismo modelo se midió en dos versiones, la más nueva no fue más lenta, pero las diferencias entran en la variación normal entre sesiones.
-
-Las 467 mediciones de LM Studio, incluidos prompts largos y tiempo al primer token, están en [docs/benchmarks.csv](docs/benchmarks.csv).
+El runtime ROCm 2.22.0, que no necesita el parche, no pudo cargar Qwen4. Esa prueba y otras con más modelos, hechas en la aplicación LM Studio, están en [docs/benchmarks.md](docs/benchmarks.md) (en inglés).
 
 ### Mide tu propio PC
 
@@ -134,7 +126,7 @@ Por defecto usa un mensaje corto y un contexto de 8k. Para acercarte al uso real
 .\scripts\Measure-Speed.ps1 -Speculative MTP, DFlash
 ```
 
-Todas las pruebas envían el mismo texto al motor de LM Studio, con temperatura 0, una respuesta de largo fijo (400 tokens) y un calentamiento que no cuenta, y guardan la mediana de 3 mediciones. Las combinaciones muy lentas hacen una sola medición más corta. Los ajustes no son los mismos que en las tablas de arriba, así que no las compares.
+Todas las pruebas envían el mismo texto al motor de LM Studio, con temperatura 0, una respuesta de largo fijo (400 tokens) y un calentamiento que no cuenta, y guardan la mediana de 3 mediciones. Las combinaciones muy lentas hacen una sola medición más corta.
 
 ## Requisitos
 
@@ -230,7 +222,7 @@ Si algo falla, vuelve a seleccionar la versión anterior: sigue instalada y parc
 | `Install-Patch.ps1` | Hace backup y parcha el vendor y los runtimes | Sí |
 | `Update-Runtime.ps1` | Prepara los runtimes recién instalados | Sí |
 | `Test-Patch.ps1` | Verifica hashes y lista las GPUs que ve el motor de LM Studio | No |
-| `Measure-Speed.ps1` | Mide todos tus modelos, tarjetas y runtimes y escribe una tabla | Solo `docs\measurements.*` |
+| `Measure-Speed.ps1` | Mide todos tus modelos, tarjetas y runtimes y escribe una tabla | Solo `docs\measurements*` |
 | `Repair-GpuSplit.ps1` | Lista o restablece el ajuste de GPU por modelo (segunda GPU sin usar) | Con `-Model` |
 | `Restore-Backup.ps1` | Deshace el parche | Sí |
 
